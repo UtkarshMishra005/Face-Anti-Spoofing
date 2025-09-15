@@ -1,0 +1,5 @@
+## Introduction
+#### Face recognition is widely used for authentication in devices, access control, and financial transactions. However, these systems are susceptible to spoofing attacks, where adversaries present printed photos, digital screens, or masks to impersonate legitimate users. Such vulnerabilities can lead to unauthorized access and significant security breaches. Therefore, robust and efficient face anti-spoofing is essential for the safe deployment of biometric systems, especially in real-time applications where latency and computational resources are constrained. We propose a novel yet lightweight solution based on YOLO (You Only Look Once), typically used for object detection, adapted here for binary classification of real vs. fake faces. This unification of detection and spoof verification enables real-time inference with minimal overhead, making it suitable for deployment on edge devices.
+
+## Methodology
+<img width="451" height="675" alt="image" src="https://github.com/user-attachments/assets/cfe38093-e2b3-43f5-9c52-d8bc245ff98b" />
